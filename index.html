@@ -13,8 +13,8 @@
 
     body {
       font-family: 'Segoe UI', sans-serif;
-      background: #1a1a2e;
-      color: #eee;
+      background: #0039A6;
+      color: #FFFFFF;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -26,14 +26,14 @@
       font-size: 2.5rem;
       margin-bottom: 0.5rem;
       letter-spacing: 2px;
-      color: #e94560;
+      color: #FFFFFF;
     }
 
     #status {
       font-size: 1.2rem;
       margin-bottom: 1.5rem;
       min-height: 1.5rem;
-      color: #a8dadc;
+      color: #FFFFFF;
     }
 
     #board {
@@ -44,7 +44,7 @@
     }
 
     .cell {
-      background: #16213e;
+      background: #FFFFFF;
       border-radius: 12px;
       display: flex;
       align-items: center;
@@ -57,20 +57,21 @@
     }
 
     .cell:hover:not(.taken) {
-      background: #0f3460;
+      background: #f0f0f0;
       transform: scale(1.05);
     }
 
     .cell.x {
-      color: #e94560;
+      color: #D52B1E;
     }
 
     .cell.o {
-      color: #a8dadc;
+      color: #0039A6;
     }
 
     .cell.winner {
-      background: #0f3460;
+      background: #D52B1E;
+      color: #FFFFFF;
       animation: pulse 0.6s ease-in-out infinite alternate;
     }
 
@@ -84,7 +85,7 @@
       gap: 2rem;
       margin: 1.5rem 0;
       font-size: 1rem;
-      color: #ccc;
+      color: #FFFFFF;
     }
 
     #score span {
@@ -93,19 +94,19 @@
 
     #score .label {
       font-size: 0.8rem;
-      color: #888;
+      color: #c0cce8;
       display: block;
     }
 
-    #score .x-score { color: #e94560; font-size: 1.5rem; font-weight: bold; }
-    #score .o-score { color: #a8dadc; font-size: 1.5rem; font-weight: bold; }
-    #score .tie-score { color: #ccc; font-size: 1.5rem; font-weight: bold; }
+    #score .x-score { color: #D52B1E; font-size: 1.5rem; font-weight: bold; }
+    #score .o-score { color: #FFFFFF; font-size: 1.5rem; font-weight: bold; }
+    #score .tie-score { color: #c0cce8; font-size: 1.5rem; font-weight: bold; }
 
     #restart {
       margin-top: 0.5rem;
       padding: 0.6rem 2rem;
       font-size: 1rem;
-      background: #e94560;
+      background: #D52B1E;
       color: white;
       border: none;
       border-radius: 8px;
@@ -114,7 +115,7 @@
     }
 
     #restart:hover {
-      background: #c73652;
+      background: #b02318;
     }
   </style>
 </head>
